@@ -1,0 +1,32 @@
+@article{Atomic-Scale-Mechanisms-of-Electrochemical-Pt-Dissolution,
+    author = {Zhiyao Duan, Graeme Hankelman},
+    title = {Atomic-Scale Mechanisms of Electrochemical Pt Dissolution},
+    journal = {ACS Catalysis},
+    year = {2021},
+}
+@article{Revisiting-the-Oxidation,
+    author = {Chang Li, Xi Chen, Liming Shen, Ningzhong Bao},
+    title = {Revisiting the Oxidation of Graphite: Reaction Mechanism, Chemical Stability, and Structure Self-Regulation},
+    journal = {ASC Omega},
+    year = {2020},
+}
+@article{CL-defomration,
+  author = {Leon Jacobse, Vedran Vonk, Ian T. McCrum, Christoph Seitz, Marc T.M. Koper, Marcel J. Rost, Andreas Stierle},
+  title = {Electrochemical oxidation of Pt(111) beyond the place-exchange model},
+  journal = {Electrochimica Acta},
+  year = 2022,
+  volume = {407},
+  number = {1},
+}
+@unpublished{Figure1ref,
+    author = {Guo, Hui, Lubing Chen, Sara Adeeba Ismail, Lulu Jiang},
+    title = {GDL for Proton Exchange Membrane Fuel Cells. Encyclopedia},
+    note = {An encylopedia on the gas diffusion layer},
+    url = {https://encyclopedia.pub/entry/38590},
+}
+@article{Figure2ref,
+    author = {Rik Mom, Lorenz Frevel, Juan-Jesús Velasco-Vélez, Milivoj Plodinec, Axel Knop-Gericke, Robert Schlögl},
+    title = {The Oxidation of Platinum under Wet Conditions Observed by Electrochemical X-ray Photoelectron Spectroscopy},
+    journal = {Journal of the Americal Chemical Society},
+    year = {2019},
+}
